@@ -1,0 +1,9 @@
+#!/bin/sh
+
+pipewire &
+sleep 1
+wireplumber &
+
+polybar -r main &
+
+exec dbus-run-session -- cwm
